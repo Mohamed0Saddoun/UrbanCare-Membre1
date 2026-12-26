@@ -27,10 +27,10 @@ membre1_auth/
 
 └── frontend/
 
-    ├── login.php           # Formulaire de connexion
+   ├── login.php           # Formulaire de connexion
     
-    ├── register.php        # Formulaire d'inscription
+   ├── register.php        # Formulaire d'inscription
     
-    ├── profile.php         # Interface de gestion du profil
+   ├── profile.php         # Interface de gestion du profil
     
-    └── style.css           # Styles spécifiques au module Auth
+   └── style.css           # Styles spécifiques au module Auth
