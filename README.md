@@ -24,5 +24,6 @@ membre1_auth/
     ├── register.php        # Formulaire d'inscription
     ├── profile.php         # Interface de gestion du profil
     └── style.css           # Styles spécifiques au module Auth
+    
 
 
