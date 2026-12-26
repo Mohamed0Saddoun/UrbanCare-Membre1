@@ -13,7 +13,7 @@ Le module membres/membre1_auth/ gère l'ensemble du cycle de vie des sessions ut
 
 📂 Structure des Fichiers (Module Membre 1)
 
-membre1_auth/
+membre1_auth/ 
 ├── backend/
 │   ├── login.php           # Traitement de l'authentification
 │   ├── register.php        # Traitement de l'inscription
@@ -24,6 +24,3 @@ membre1_auth/
     ├── register.php        # Formulaire d'inscription
     ├── profile.php         # Interface de gestion du profil
     └── style.css           # Styles spécifiques au module Auth
-    
-
-
