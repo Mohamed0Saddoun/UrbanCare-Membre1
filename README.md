@@ -17,13 +17,13 @@ membre1_auth/
 
 ├── backend/
 
-│   ├── login.php           # Traitement de l'authentification
+   │   ├── login.php           # Traitement de l'authentification
 
-│   ├── register.php        # Traitement de l'inscription
+   │   ├── register.php        # Traitement de l'inscription
 
-│   ├── update_profile.php  # Mise à jour des données du profil
+   │   ├── update_profile.php  # Mise à jour des données du profil
 
-│   └── logout.php          # Fermeture de la session
+   │   └── logout.php          # Fermeture de la session
 
 └── frontend/
 
