@@ -26,7 +26,7 @@ UrbanCare/
 │           ├── register.php        # Formulaire d'inscription
 │           ├── profile.php         # Interface de gestion du profil
 │           └── style.css           # Styles spécifiques au module Auth
------------
+-
 ├── shared/
 │   ├── config/
 │   │   └── database.php            # Connexion PDO à la base de données
