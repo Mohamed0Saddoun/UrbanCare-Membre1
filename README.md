@@ -13,28 +13,16 @@ Le module membres/membre1_auth/ gère l'ensemble du cycle de vie des sessions ut
 
 📂 Structure des Fichiers (Module Membre 1)
 
- UrbanCare/
-├── membres/
-│   └── membre1_auth/
-│       ├── backend/
-│       │   ├── login.php           # Traitement de l'authentification
-│       │   ├── register.php        # Traitement de l'inscription
-│       │   ├── update_profile.php  # Mise à jour des données du profil
-│       │   └── logout.php          # Fermeture de la session
-│       └── frontend/
-│           ├── login.php           # Formulaire de connexion
-│           ├── register.php        # Formulaire d'inscription
-│           ├── profile.php         # Interface de gestion du profil
-│           └── style.css           # Styles spécifiques au module Auth
--
-├── shared/
-│   ├── config/
-│   │   └── database.php            # Connexion PDO à la base de données
-│   └── includes/
-│       ├── header.php              # Barre de navigation dynamique selon la session
-│       ├── footer.php              # Pied de page commun
-│       └── functions.php           # Fonctions utilitaires et contrôle d'accès
-└── database/
-    └── urbancare.sql               # Schéma SQL et données initiales
+membre1_auth/
+├── backend/
+│   ├── login.php           # Traitement de l'authentification
+│   ├── register.php        # Traitement de l'inscription
+│   ├── update_profile.php  # Mise à jour des données du profil
+│   └── logout.php          # Fermeture de la session
+└── frontend/
+    ├── login.php           # Formulaire de connexion
+    ├── register.php        # Formulaire d'inscription
+    ├── profile.php         # Interface de gestion du profil
+    └── style.css           # Styles spécifiques au module Auth
 
 
