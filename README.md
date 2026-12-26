@@ -15,6 +15,7 @@ Le module membres/membre1_auth/ gère l'ensemble du cycle de vie des sessions ut
 
 membre1_auth/ 
 ├── backend/
+
 │   ├── login.php           # Traitement de l'authentification
 │   ├── register.php        # Traitement de l'inscription
 │   ├── update_profile.php  # Mise à jour des données du profil
